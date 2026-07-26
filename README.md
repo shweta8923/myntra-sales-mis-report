@@ -54,9 +54,4 @@ The raw data lives across four separate sheets — Orders, Customers, Products, 
 
 - `Myntra_MIS_Report.xlsx` — The complete MIS report workbook
 
-## How to Use
 
-1. Download `Myntra_MIS_Report.xlsx`
-2. Open in Excel
-3. Explore the **MIS Summary** sheet for the full dashboard
-4. Update the raw data in Orders/Customers/Products/Returns — all KPIs and tables recalculate automatically
